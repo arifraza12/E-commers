@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+    
+}
+
+
+header {
+    background: gray;
+    color:black;
+    padding: 30px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    font-style: oblique;
+}
+
+header nav a {
+    color: black;
+    margin-left: 20px;
+    text-decoration: none;
+    
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: linear-gradient(to right, #000, #444);
+    color: green;
+    text-align: center;
+    padding: 80px;
+    border-radius: 10px;
+    font-style: oblique;
+
+
+}
+
+.hero button {
+    padding: 10px 25px;
+    background: white;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+    
+
+}
+
+.products {
+    padding: 50px;
+    text-align: center;
+}
+
+.products h2 {
+    margin-bottom: 40px;
+    
+}
+
+.product-box {
+    display: inline-block;
+    width: 220px;
+    border: 2px solid red;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: gray;
+    font-style: oblique;
+    
+    
+}
+
+.product-box img {
+    width: 100%;
+    border-radius: 10px;
+    
+
+}
+
+.product-box button {
+    background: black;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    
+    
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    border-radius: 10px;
+    font-style: oblique;
+    
+
+}
+
